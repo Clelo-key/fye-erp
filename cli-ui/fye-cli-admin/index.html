@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>%VITE_APP_TITLE%</title>
+    <style>
+      :root {
+        --primary-color: #00f2fe;
+        --secondary-color: #4facfe;
+        --bg-color: #0f172a;
+      }
+
+      /* 重置默认样式 */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        overflow: hidden; /* 确保页面本身不出现滚动条 */
+      }
+
+      .app {
+        display: flex;
+        width: 100%;
+        height: 100vh; /* 改回标准vh单位 */
+        min-height: 100vh; /* 确保最小高度 */
+        justify-content: center;
+        align-items: center;
+        background: var(--bg-color);
+        overflow: hidden;
+        font-family: 'Segoe UI', system-ui, sans-serif;
+      }
+
+      .loader-container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      /* 旋转的外环 */
+      .shimmer-ring {
+        position: relative;
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        background: conic-gradient(from 0deg, transparent 20%, var(--primary-color));
+        animation: rotate 1.5s linear infinite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* 内部遮罩，形成环形感 */
+      .shimmer-ring::before {
+        content: '';
+        position: absolute;
+        inset: 8px;
+        background: var(--bg-color);
+        border-radius: 50%;
+        z-index: 1;
+      }
+
+      /* 外发光层 */
+      .shimmer-ring::after {
+        content: '';
+        position: absolute;
+        inset: 0px;
+        background: conic-gradient(from 0deg, transparent 20%, var(--primary-color));
+        border-radius: 50%;
+        filter: blur(15px);
+        opacity: 0.6;
+      }
+
+      /* 中心的 Logo 或 图标 */
+      .loader-logo {
+        position: absolute;
+        width: 60px;
+        height: 60px;
+        z-index: 2;
+        filter: drop-shadow(0 0 10px var(--primary-color));
+      }
+
+      /* 加载文字 */
+      .loading-text {
+        margin-top: 40px;
+        color: #fff;
+        font-size: 1.2rem;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        font-weight: 300;
+        display: flex;
+        gap: 5px;
+      }
+
+      .loading-text span {
+        animation: wave 1.5s infinite ease-in-out;
+      }
+
+      /* 动画定义 */
+      @keyframes rotate {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes wave {
+        0%,
+        40%,
+        100% {
+          transform: translateY(0);
+          opacity: 0.5;
+        }
+        20% {
+          transform: translateY(-10px);
+          opacity: 1;
+          color: var(--primary-color);
+        }
+      }
+
+      /* 为每个字符设置延迟 */
+      .loading-text span:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+      .loading-text span:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+      .loading-text span:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+      .loading-text span:nth-child(4) {
+        animation-delay: 0.4s;
+      }
+      .loading-text span:nth-child(5) {
+        animation-delay: 0.5s;
+      }
+      .loading-text span:nth-child(6) {
+        animation-delay: 0.6s;
+      }
+      .loading-text span:nth-child(7) {
+        animation-delay: 0.7s;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app" id="app">
+      <div class="loader-container">
+        <div class="shimmer-ring"></div>
+        <div class="loading-text">
+          <span>L</span><span>O</span><span>A</span><span>D</span><span>I</span><span>N</span
+          ><span>G</span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

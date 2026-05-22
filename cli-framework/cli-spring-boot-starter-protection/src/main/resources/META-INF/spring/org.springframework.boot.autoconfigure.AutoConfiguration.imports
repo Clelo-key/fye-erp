@@ -1,0 +1,4 @@
+cn.fye.framework.idempotent.config.CliIdempotentConfiguration
+cn.fye.framework.lock4j.config.CliLock4jConfiguration
+cn.fye.framework.ratelimiter.config.CliRateLimiterConfiguration
+cn.fye.framework.signature.config.CliApiSignatureAutoConfiguration

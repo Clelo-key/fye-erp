@@ -1,0 +1,3 @@
+cn.fye.framework.datasource.config.CliDataSourceAutoConfiguration
+cn.fye.framework.mybatis.config.CliMybatisAutoConfiguration
+cn.fye.framework.translate.config.CliTranslateAutoConfiguration

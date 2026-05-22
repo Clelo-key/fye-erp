@@ -1,0 +1,3 @@
+cn.fye.framework.mq.redis.config.CliRedisMQProducerAutoConfiguration
+cn.fye.framework.mq.redis.config.CliRedisMQConsumerAutoConfiguration
+cn.fye.framework.mq.rabbitmq.config.CliRabbitMQAutoConfiguration

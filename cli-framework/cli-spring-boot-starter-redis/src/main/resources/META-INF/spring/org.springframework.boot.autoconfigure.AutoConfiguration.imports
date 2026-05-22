@@ -1,0 +1,2 @@
+cn.fye.framework.redis.config.CliRedisAutoConfiguration
+cn.fye.framework.redis.config.CliCacheAutoConfiguration

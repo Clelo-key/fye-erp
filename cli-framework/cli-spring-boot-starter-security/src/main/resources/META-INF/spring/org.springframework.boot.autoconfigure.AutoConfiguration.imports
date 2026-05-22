@@ -1,0 +1,3 @@
+cn.fye.framework.security.config.CliSecurityAutoConfiguration
+cn.fye.framework.security.config.CliWebSecurityConfigurerAdapter
+cn.fye.framework.operatelog.config.CliOperateLogConfiguration

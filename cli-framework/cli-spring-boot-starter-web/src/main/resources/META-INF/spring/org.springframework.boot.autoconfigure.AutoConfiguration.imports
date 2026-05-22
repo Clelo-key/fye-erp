@@ -1,0 +1,7 @@
+cn.fye.framework.apilog.config.CliApiLogAutoConfiguration
+cn.fye.framework.jackson.config.CliJacksonAutoConfiguration
+cn.fye.framework.swagger.config.CliSwaggerAutoConfiguration
+cn.fye.framework.web.config.CliWebAutoConfiguration
+cn.fye.framework.xss.config.CliXssAutoConfiguration
+cn.fye.framework.banner.config.CliBannerAutoConfiguration
+cn.fye.framework.encrypt.config.CliApiEncryptAutoConfiguration

@@ -1,0 +1,2 @@
+cn.fye.framework.tracer.config.CliTracerAutoConfiguration
+cn.fye.framework.tracer.config.CliMetricsAutoConfiguration
